@@ -1,19 +1,10 @@
-document.addEventListener("DOMContentLoaded", function () {
-  const menuContainer = document.querySelector(".menu-items");
-  const leftBtn = document.getElementById("scroll-left");
-  const rightBtn = document.getElementById("scroll-right");
+document.addEventListener("DOMContentLoaded", () => {
+  const feedbackForm = document.getElementById('feedbackForm');
+  const thankYouMsg = document.getElementById('thankYouMsg');
 
-  leftBtn.addEventListener("click", function () {
-    menuContainer.scrollBy({
-      left: -300,
-      behavior: "smooth"
-    });
-  });
-
-  rightBtn.addEventListener("click", function () {
-    menuContainer.scrollBy({
-      left: 300,
-      behavior: "smooth"
-    });
+  feedbackForm.addEventListener('submit', e => {
+    e.preventDefault();
+    thankYouMsg.style.display = 'block';
+    feedbackForm.reset();
   });
 });

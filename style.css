@@ -2,17 +2,20 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Segoe UI', sans-serif;
+  font-family: "Poppins", sans-serif;
 }
 
+/* Body */
 body {
-  background: linear-gradient(to bottom right, #0f2027, #203a43, #2c5364);
-  color: white;
+  background-color: #fdfcfb;
+  color: #333;
   line-height: 1.6;
 }
 
+/* HEADER */
 header {
-  background-color: #001f3f;
+  background-color: #e3efe8;
+  color: #2f3e46;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -20,11 +23,13 @@ header {
   position: sticky;
   top: 0;
   z-index: 1000;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
 }
 
 .logo {
-  font-size: 1.5rem;
-  font-weight: bold;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #354f52;
 }
 
 nav ul {
@@ -34,40 +39,45 @@ nav ul {
 }
 
 nav a {
-  color: white;
+  color: #2f3e46;
   text-decoration: none;
   font-weight: 500;
+  transition: color 0.3s ease;
 }
 
+nav a:hover {
+  color: #84a98c;
+}
+
+/* HERO SECTION */
 .hero {
-  padding: 5rem 2rem;
+  background: linear-gradient(to bottom right, #f2f7f4, #eaf1ec);
   text-align: center;
-  background: transparent;
+  padding: 5rem 2rem;
 }
 
 .hero h1 {
   font-size: 2.8rem;
-  background: rgba(0, 0, 0, 0.6);
-  display: inline-block;
-  padding: 1rem 2rem;
-  border-radius: 10px;
+  color: #2f3e46;
+  margin-bottom: 1rem;
 }
 
 .hero p {
-  margin-top: 1rem;
   font-size: 1.1rem;
-  color: #c0e8ff;
+  color: #52796f;
 }
 
+/* MENU SECTION */
 .menu-section {
   padding: 3rem 2rem;
+  background: #ffffff;
 }
 
 .menu-section h2 {
   font-size: 2rem;
-  margin-bottom: 1.5rem;
-  color: #89d5ff;
+  color: #2f3e46;
   text-align: center;
+  margin-bottom: 2rem;
 }
 
 .menu-scroll {
@@ -80,13 +90,19 @@ nav a {
 
 .menu-item {
   flex: 0 0 auto;
-  width: 250px;
-  background-color: #012940;
+  width: 230px;
+  background-color: #f4f9f6;
   border-radius: 12px;
   padding: 1rem;
   text-align: center;
   scroll-snap-align: start;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.menu-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
 .menu-item img {
@@ -98,33 +114,61 @@ nav a {
 
 .menu-item h3 {
   margin-top: 0.8rem;
-  color: #f0f8ff;
+  color: #2f3e46;
 }
 
 .menu-item p {
-  color: #89d5ff;
+  color: #52796f;
   font-weight: bold;
 }
 
-.about, .contact {
+/* ABOUT SECTION */
+.about {
+  background-color: #e3efe8;
   padding: 3rem 2rem;
   text-align: center;
-  background-color: #001f3f;
+  color: #2f3e46;
 }
 
-footer {
-  text-align: center;
-  padding: 1rem;
-  background-color: #000814;
-  color: #b2bec3;
-  font-size: 0.9rem;
+.about h2 {
+  font-size: 2rem;
+  color: #354f52;
+  margin-bottom: 1rem;
 }
+
+.about p {
+  max-width: 750px;
+  margin: auto;
+  font-size: 1.05rem;
+  color: #52796f;
+  line-height: 1.8;
+}
+
+/* CONTACT SECTION */
+.contact {
+  background-color: #ffffff;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.contact h2 {
+  color: #2f3e46;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.contact p {
+  color: #52796f;
+}
+
 .feedback-box {
   margin-top: 20px;
-  background: #ffffff10;
-  padding: 20px;
+  background: #f2f7f4;
+  padding: 25px;
   border-radius: 10px;
-  backdrop-filter: blur(5px);
+  max-width: 400px;
+  margin-inline: auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
 .feedback-box form {
@@ -136,21 +180,37 @@ footer {
 .feedback-box textarea {
   padding: 10px;
   margin-bottom: 15px;
-  border: none;
+  border: 1px solid #cfd8d3;
   border-radius: 5px;
   font-size: 1em;
+  outline: none;
+}
+
+.feedback-box input:focus,
+.feedback-box textarea:focus {
+  border-color: #84a98c;
 }
 
 .feedback-box button {
-  background-color: #00aaff;
+  background-color: #84a98c;
   color: white;
   padding: 10px;
   border: none;
   border-radius: 6px;
   cursor: pointer;
+  font-weight: 600;
   transition: background 0.3s ease;
 }
 
 .feedback-box button:hover {
-  background-color: #008ecc;
+  background-color: #52796f;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #e3efe8;
+  color: #354f52;
+  font-size: 0.9rem;
 }

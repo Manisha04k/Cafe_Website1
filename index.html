@@ -2,23 +2,17 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Coffee Pot</title>
   <link rel="stylesheet" href="style.css" />
 </head>
-<script>
-  document.getElementById('feedbackForm').addEventListener('submit', function (e) {
-    e.preventDefault();
-    document.getElementById('thankYouMsg').style.display = 'block';
-    this.reset();
-  });
-</script>
 
 <body>
   <header>
-    <div class="logo">The Coffee Pot</div>
+    <div class="logo">☕ The Coffee Pot</div>
     <nav>
       <ul>
+        <li><a href="#hero">Home</a></li>
         <li><a href="#menu">Menu</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -26,13 +20,14 @@
     </nav>
   </header>
 
-  <section class="hero">
-    <h1>The Most Vibrant Cafe in Town!</h1>
-    <p>Delicious tastes. Vibrant vibes. Unforgettable moments.</p>
+  <section class="hero" id="hero">
+    <h1>Welcome to The Coffee Pot</h1>
+    <p>Your perfect spot for rich brews & cozy vibes ☕</p>
+    <a href="#menu" class="cta-btn">Explore Menu</a>
   </section>
 
   <section class="menu-section" id="menu">
-    <h2>Our Menu</h2>
+    <h2>Our Signature Menu</h2>
     <div class="menu-scroll">
       <div class="menu-item">
         <img src="images/sandwich.jpg" alt="Sandwich">
@@ -50,7 +45,7 @@
         <p>₹250</p>
       </div>
       <div class="menu-item">
-        <img src="C:\Users\K Manisha\OneDrive\Desktop\Cafe website\Images\choco lava cake.webp" alt="Choco Lava Cake">
+        <img src="images/choco-lava.jpg" alt="Choco Lava Cake">
         <h3>Choco Lava Cake</h3>
         <p>₹180</p>
       </div>
@@ -60,47 +55,47 @@
         <p>₹90</p>
       </div>
       <div class="menu-item">
-        <img src="C:\Users\K Manisha\OneDrive\Desktop\Cafe website\Images\Dalgona coffee.jpg" alt="coffee">
+        <img src="images/dalgona.jpg" alt="Dalgona Coffee">
         <h3>Dalgona Coffee</h3>
         <p>₹120</p>
       </div>
       <div class="menu-item">
-        <img src="C:\Users\K Manisha\OneDrive\Desktop\Cafe website\Images\french fries.jpg" alt="French fries">
+        <img src="images/fries.jpg" alt="French Fries">
         <h3>French Fries</h3>
         <p>₹120</p>
       </div>
-      <!-- Add more menu items as needed -->
     </div>
   </section>
 
   <section class="about" id="about">
     <h2>About Us</h2>
-    <pre>Welcome to The Coffee Pot, where warmth brews as richly as our coffee! We're a cozy cafe dedicated to bringing you 
-         the perfect blend of delicious pastries, exquisite coffee varieties, and delightful desserts, all crafted with the highest quality ingredients and offered at the best possible value.
-         At The Coffee Pot, we believe in creating a welcoming space where every visit feels like a treat. Whether you're starting your day with a perfectly brewed cup, catching up with 
-         friends over a sweet indulgence, or simply seeking a quiet moment to yourself, we're here to make your experience special. Come in, relax, and savor the taste of quality and 
-         passion in every bite and every sip.
-    </pre>
+    <p>
+      At The Coffee Pot, we serve more than coffee — we serve comfort. Our café brings together freshly brewed flavors,
+      handcrafted desserts, and the warmth of friendly conversations. Whether you’re here to relax, work, or catch up
+      with friends, you’ll find the perfect corner waiting for you.
+    </p>
   </section>
 
- <section class="contact" id="contact">
-  <h2>Contact Us</h2>
-  <p>Email: contact@bluewavecafe.com | Phone: +91-9876543210</p>
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: contact@coffeepot.com | Phone: +91-9876543210</p>
 
-  <div class="feedback-box">
-    <h3>We'd love your feedback!</h3>
-    <form id="feedbackForm">
-      <input type="text" name="name" placeholder="Your Name" required />
-      <input type="email" name="email" placeholder="Your Email" required />
-      <textarea name="message" rows="5" placeholder="Your Feedback" required></textarea>
-      <button type="submit">Submit</button>
-    </form>
-    <p id="thankYouMsg" style="display:none;">Thanks for your feedback!</p>
-  </div>
-</section>
+    <div class="feedback-box">
+      <h3>We'd love your feedback!</h3>
+      <form id="feedbackForm">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" rows="5" placeholder="Your Feedback" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+      <p id="thankYouMsg" style="display:none;">Thanks for your feedback!</p>
+    </div>
+  </section>
 
   <footer>
-    <p>&copy; 2025 BlueWave Café. All rights reserved.</p>
+    <p>&copy; 2025 The Coffee Pot. All rights reserved.</p>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
